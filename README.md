@@ -2,6 +2,9 @@
 
 An ExtendScript for Adobe InDesign that reads the numbering settings of the numbered paragraph styles and paragraphs in a document, and points to the ones that make multi-level heading numbers come out wrong (2.2.2 instead of 1.1.2, sections that start at 3.3 in chapter 3, subsections that show 1.0.1). It changes nothing in the document.
 
+- Video: https://youtu.be/bFUbKAZK9JA
+- Written guide: https://www.linguist-coder.com/2026/12/fix-indesign-heading-numbering.html
+
 ## Install
 
 1. Download `CheckNumbering.jsx` from the [latest release](https://github.com/linguist-coder/indesign-numbering-check/releases/latest).
