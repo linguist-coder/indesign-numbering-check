@@ -10,9 +10,9 @@ Head2: list Heads, level 3, ^1.^2.^3[tab], restart any previous level
 === C1 the broken setup at the top of the written guide
 shown: 1 LOGO | 1.1 CORRECT | 1.1.1 IDEA | 2.2.2 SPACE | 2.2 WRONG | 2 TYPE | 3.3 FONTS | 1.1.1 SIZES | 3 COLOR | 4.4 PRINT | 5.5 SCREEN
 Style settings (3):
-Head1: the Number field contains ^# 2 times. Each of those positions shows this level's number. Use ^1.^2.
+Head1: the Number field contains ^# 2 times. Each of those positions shows this level's number. Change the field to "^1.^2^t" (without the quotes).
 Head1: does not restart after a higher level, so numbers keep counting into the next chapter.
-Head2: the Number field contains ^# 3 times. Each of those positions shows this level's number. Use ^1.^2.^3.
+Head2: the Number field contains ^# 3 times. Each of those positions shows this level's number. Change the field to "^1.^2.^3^t" (without the quotes).
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^#[tab], restart -
@@ -192,7 +192,7 @@ page 1, "LOGO" (Title): numbering added locally
 === C20 Head2 number field ^1.^#.^#
 shown: 1 LOGO | 1.1 CORRECT | 1.1.1 IDEA | 1.2.2 SPACE | 1.2 WRONG | 2 TYPE | 2.1 FONTS | 2.1.1 SIZES | 3 COLOR | 3.1 PRINT | 3.2 SCREEN
 Style settings (1):
-Head2: the Number field contains ^# 2 times. Each of those positions shows this level's number. Use ^1.^2.^3.
+Head2: the Number field contains ^# 2 times. Each of those positions shows this level's number. Change the field to "^1.^2.^3^t" (without the quotes).
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^1[tab], restart -
@@ -346,7 +346,7 @@ Head2: list Heads, level 3, ^1.^2.^3[tab], restart any previous level
 === C30 section style Number field empty
 shown: 1 LOGO |  CORRECT | 1.0.1 IDEA | 1.0.2 SPACE |  WRONG | 2 TYPE |  FONTS | 2.0.1 SIZES | 3 COLOR |  PRINT |  SCREEN
 Style settings (1):
-Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter ^1.^2^t to show the number followed by a tab.
+Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter "^1.^2^t" (without the quotes) to show the number followed by a tab.
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^1[tab], restart -
@@ -373,7 +373,7 @@ Head2: list Heads, level 3, ^1.^2.^3[tab], restart any previous level
 === C34 section style Number field holds only a tab
 shown: 1 LOGO |  CORRECT | 1.0.1 IDEA | 1.0.2 SPACE |  WRONG | 2 TYPE |  FONTS | 2.0.1 SIZES | 3 COLOR |  PRINT |  SCREEN
 Style settings (1):
-Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter ^1.^2^t to show the number followed by a tab.
+Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter "^1.^2^t" (without the quotes) to show the number followed by a tab.
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^1[tab], restart -
@@ -403,7 +403,7 @@ Head2: list Heads, level 3, ^1.^2.^3[tab], restart any previous level
 === C37 section style Number field holds only an em space (^m)
 shown: 1 LOGO |   CORRECT | 1.0.1 IDEA | 1.0.2 SPACE |   WRONG | 2 TYPE |   FONTS | 2.0.1 SIZES | 3 COLOR |   PRINT |   SCREEN
 Style settings (1):
-Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter ^1.^2^t to show the number followed by a tab.
+Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter "^1.^2^t" (without the quotes) to show the number followed by a tab.
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^1[tab], restart -
@@ -412,7 +412,7 @@ Head2: list Heads, level 3, ^1.^2.^3[tab], restart any previous level
 === C38 section style Number field holds only a figure space (^/)
 shown: 1 LOGO |   CORRECT | 1.0.1 IDEA | 1.0.2 SPACE |   WRONG | 2 TYPE |   FONTS | 2.0.1 SIZES | 3 COLOR |   PRINT |   SCREEN
 Style settings (1):
-Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter ^1.^2^t to show the number followed by a tab.
+Head1: the Number field is blank or contains only spacing. In my tests, the first subsection showed 1.0.1. Enter "^1.^2^t" (without the quotes) to show the number followed by a tab.
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^1[tab], restart -

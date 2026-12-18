@@ -18,9 +18,9 @@ Open the document you want to check, then double-click `CheckNumbering.jsx` in t
 
 ```text
 Style settings (3):
-Head1: the Number field contains ^# 2 times. Each of those positions shows this level's number. Use ^1.^2.
+Head1: the Number field contains ^# 2 times. Each of those positions shows this level's number. Change the field to "^1.^2^t" (without the quotes).
 Head1: does not restart after a higher level, so numbers keep counting into the next chapter.
-Head2: the Number field contains ^# 3 times. Each of those positions shows this level's number. Use ^1.^2.^3.
+Head2: the Number field contains ^# 3 times. Each of those positions shows this level's number. Change the field to "^1.^2.^3^t" (without the quotes).
 
 Numbered paragraph styles (3):
 Title: list Heads, level 1, ^#[tab], restart -
